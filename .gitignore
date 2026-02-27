@@ -1,0 +1,29 @@
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Чувствительные данные
+.env
+*.key
+*.pem
+
+# Данные
+*.csv
+*.parquet
+!final_tickets_tenge_df.csv
+
+# Визуализации
+*.png
+*.jpg
+*.svg
